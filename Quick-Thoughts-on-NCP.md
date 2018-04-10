@@ -1,0 +1,6 @@
+- Decide on project name to present to Nextcloud
+- Add project to Nextcloud website
+- Blog post on NCP from Nextcloud
+- Re-design case files for Pi 2/3, Odroid C1. Odroid C2.
+- Push case files to NCP github
+- Replace default example files with ones relevant to NCP
